@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "title": "The Boy Who Walked for Books",
+    "language": "am",
+    "audience": "REPLACE: e.g. children and families in small towns like Boku Shenen, and our relatives abroad",
+    "intent": "REPLACE: e.g. they believe that small daily sacrifices and study can open big doors",
+    "target_seconds": 65
+  },
+  "style": {
+    "block": "warm hand-painted illustration, soft golden light, grainy paper texture, muted earth palette, rural Ethiopian setting with acacia trees and simple tin-roofed houses",
+    "seed": 42
+  },
+  "characters": [
+    {
+      "id": "zerihun_child",
+      "description": "Zerihun as a boy of about 11, thin, short black hair, big thoughtful eyes, simple white shirt and grey shorts, a book always in his hand",
+      "consent": "REPLACE: Zerihun's agreement (who, when, how recorded). Also in ETHICS.md"
+    },
+    {
+      "id": "zerihun_adult",
+      "description": "Zerihun as an adult man of about 24, tall and broad-shouldered, strong jaw, short black hair, light stubble, mature adult face with confident calm smile, wearing a black graduation gown and cap",
+      "consent": "REPLACE: same as above"
+    },
+    {
+      "id": "mother",
+      "description": "Zerihun's mother, middle-aged woman in a white cotton netela shawl, warm tired smile, sleeves rolled",
+      "consent": "REPLACE: mother's agreement (who, when, how recorded)"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "duration": 8,
+      "reason": "Establish the place and the origin",
+      "shot_size": "extreme wide",
+      "characters": [],
+      "image_prompt": "small village of Boku Shenen near Adama at dawn, acacia trees, simple tin-roofed houses, golden mist",
+      "motion_prompt": "slow push-in, soft wind in the dry grass",
+      "narration": "በአዳማ በምትገኘው ትንሿ የቦኩ ሸነን ቀበሌ ዘሪሁን የሚባል ልጅ ተወለደ።",
+      "subtitle_en": "In the small kebele of Boku Shenen, Adama, a boy named Zerihun was born."
+    },
+    {
+      "id": "s02",
+      "duration": 8,
+      "reason": "Show his character: obedient, helpful",
+      "shot_size": "medium",
+      "characters": [
+        "zerihun_child",
+        "mother"
+      ],
+      "image_prompt": "Zerihun the boy carrying a water jug beside his mother in a yard, smiling",
+      "motion_prompt": "camera static, he slowly turns and smiles",
+      "narration": "ዘሪሁን ጥሩ ልጅ ነበር። ለቤተሰቦቹ ይታዘዛል፤ የቻለውንም ሁሉ ያግዛቸው ነበር።",
+      "subtitle_en": "He was a good boy. He obeyed his family and helped in every way he could."
+    },
+    {
+      "id": "s03",
+      "duration": 8,
+      "reason": "Show the family work and his role",
+      "shot_size": "medium",
+      "characters": [
+        "zerihun_child",
+        "mother"
+      ],
+      "image_prompt": "inside a modest home, mother pouring tella from a clay jug, Zerihun serving a cup to a seated customer",
+      "motion_prompt": "slow pan right",
+      "narration": "እናቱ ጠላ ትሸጥ ነበር። ደንበኞች ጠላ ሊጠጡ ወደ ቤታቸው ሲመጡ ዘሪሁን ያስተናግዳቸው ነበር።",
+      "subtitle_en": "His mother sold  tella. When customers came to drink at home, Zerihun served them."
+    },
+    {
+      "id": "s04",
+      "duration": 8,
+      "reason": "The key image: study never stops",
+      "shot_size": "close-up",
+      "characters": [
+        "zerihun_child"
+      ],
+      "image_prompt": "Zerihun's face lit by soft light, an open maths book in his hands while a customer's cup waits beside him",
+      "motion_prompt": "very slow push-in",
+      "narration": "እያስተናገደም እንኳ መጽሐፍ ከጎኑ አይርቅም ነበር። ከሁሉም ይበልጥ የሚወደው ሂሳብን ነበር።",
+      "subtitle_en": "Even while serving, he kept a book close. Maths was what he loved most."
+    },
+    {
+      "id": "s05",
+      "duration": 8,
+      "reason": "The sacrifice: walking to save for books",
+      "shot_size": "wide",
+      "characters": [
+        "zerihun_child"
+      ],
+      "image_prompt": "Zerihun walking alone on a long dusty road past a minibus taxi, books under his arm, morning light",
+      "motion_prompt": "slow pan left, he walks steadily",
+      "narration": "ቤተሰቦቹ የትራንስፖርት ገንዘብ ይሰጡት ነበር። እርሱ ግን በእግሩ ይሄድና ገንዘቡን መጽሐፍ ለመግዛት ያጠራቅም ነበር።",
+      "subtitle_en": "His family gave him transport money. He walked instead and saved it to buy books."
+    },
+    {
+      "id": "s06",
+      "duration": 8,
+      "reason": "The result of the effort",
+      "shot_size": "medium",
+      "characters": [
+        "zerihun_child"
+      ],
+      "image_prompt": "school classroom, Zerihun holding a paper with the top score, classmates smiling",
+      "motion_prompt": "gentle push-in",
+      "narration": "በትምህርት ቤቱ ሁልጊዜ አንደኛ ይወጣ ነበር።",
+      "subtitle_en": "At school he was top of his class, every single time."
+    },
+    {
+      "id": "s07",
+      "duration": 8,
+      "reason": "The big step: university",
+      "shot_size": "wide",
+      "characters": [],
+      "image_prompt": "a lanky young man of about 19 with a school bag walking toward a modern university gate, bright sky, hopeful expression, adult proportions",
+      "motion_prompt": "slow tilt up toward the sky",
+      "narration": "በዩኒቨርሲቲ መግቢያ ፈተና ጥሩ ውጤት አምጥቶ አዲስ አበባ ሳይንስና ቴክኖሎጂ ዩኒቨርሲቲ ገባ።",
+      "subtitle_en": "His entrance exam result was excellent. He joined Addis Ababa Science and Technology University."
+    },
+    {
+      "id": "s08",
+      "duration": 10,
+      "reason": "Emotional close: payoff of the sacrifice",
+      "shot_size": "close-up",
+      "characters": [
+        "zerihun_adult"
+      ],
+      "image_prompt": "close-up of a tall adult man of about 24 in a black graduation gown and cap holding a certificate, mature face, light stubble, soft golden light, quiet pride",
+      "motion_prompt": "very slow push-in",
+      "narration": "ኤሌክትሮ ሜካኒካል ምህንድስና ተምሮ በከፍተኛ ማዕረግ ተመረቀ። ለመጽሐፍ ብሎ በእግሩ የሄደው ልጅ መሃንዲስ ሆነ።",
+      "subtitle_en": "He studied electro-mechanical engineering and graduated with great distinction. The boy who walked to save for books had become an engineer."
+    }
+  ],
+  "music": {
+    "caption": "gentle acoustic strings, soft hand percussion and a warm kirar-like lyre texture, hopeful, unhurried, builds slowly, no lead melody",
+    "bpm": 72,
+    "key": "D minor",
+    "instrumental": true,
+    "cues": [
+      "0:00 enter soft with strings",
+      "duck under narration",
+      "last 15s theme returns warmer, fade out"
+    ]
+  },
+  "end_card": {
+    "text": "Made with AI",
+    "seconds": 3
+  }
+}
